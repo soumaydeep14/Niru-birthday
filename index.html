@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Chellam ❤️ - Happy 15th Birthday</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+
+    :root {
+      --primary: #ff69b4;
+      --secondary: #ba55d3;
+      --accent: #ffd700;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #2a004d 0%, #6b1b8c 40%, #c026d3 70%, #ff99cc 100%);
+      color: white;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    .floating {
+      position: fixed;
+      z-index: 1;
+      user-select: none;
+      pointer-events: none;
+      animation: float linear infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(110vh) rotate(0deg); }
+      100% { transform: translateY(-110vh) rotate(1080deg); }
+    }
+
+    .page {
+      min-height: 100vh;
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .active {
+      display: flex;
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 5.8rem;
+      text-shadow: 0 0 50px rgba(255, 105, 180, 0.95);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      opacity: 0.95;
+    }
+
+    .btn {
+      padding: 20px 60px;
+      font-size: 1.6rem;
+      background: linear-gradient(45deg, var(--primary), var(--secondary));
+      border: none;
+      border-radius: 50px;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 15px 35px rgba(255, 105, 180, 0.5);
+      transition: all 0.4s ease;
+      margin: 15px;
+    }
+
+    .btn:hover {
+      transform: scale(1.08) translateY(-5px);
+    }
+
+    .letter {
+      max-width: 780px;
+      background: rgba(255, 255, 255, 0.96);
+      color: #3f0038;
+      padding: 65px 55px;
+      border-radius: 35px;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+      line-height: 2.15;
+      font-size: 1.32rem;
+      text-align: left;
+    }
+
+    .heart {
+      color: #ff1493;
+      animation: heartbeat 1.2s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Massive Floating Elements -->
+  <script>
+    const floatItems = ['🧸','🎂','🍰','❤️','💖','💗','🎈','🌸','🌺','🌷','✨','💫','🌟','💕','🦋','🍭','🌹','💝','🎀','🐼','🍬','🕊️'];
+    for(let i = 0; i < 55; i++) {
+      const el = document.createElement('div');
+      el.className = 'floating';
+      el.textContent = floatItems[Math.floor(Math.random() * floatItems.length)];
+      el.style.left = Math.random() * 100 + '%';
+      el.style.fontSize = (1.6 + Math.random() * 3.2) + 'rem';
+      el.style.animationDuration = (10 + Math.random() * 28) + 's';
+      el.style.animationDelay = '-' + Math.random() * 45 + 's';
+      el.style.opacity = 0.65 + Math.random() * 0.35;
+      document.body.appendChild(el);
+    }
+  </script>
+
+  <!-- Page 1: Welcome -->
+  <div class="page active" id="page1">
+    <h1>Happy 15th Birthday</h1>
+    <h1 style="font-size:6.5rem; margin-top:-25px;">Chellam ❤️</h1>
+    <p class="subtitle">My Sweetest Love • My Everything</p>
+    <button class="btn" onclick="nextPage(2)">Open My Heartfelt Gift</button>
+  </div>
+
+  <!-- Page 2: Love Letter -->
+  <div class="page" id="page2">
+    <div class="letter">
+      <h2 style="text-align:center; font-size:3.2rem; margin-bottom:35px; color:#c026d3; font-family:'Dancing Script', cursive;">My Dearest Chellam,</h2>
+      <p>Happy Birthday to the woman who stole my heart and makes every single day brighter! Today is all about celebrating you—the most caring, beautiful, and incredible person I know.</p>
+      <p>Looking back at the memories we’ve created, I realize how blessed I am to have you by my side. You bring so much love, laughter, and joy into my life, and I honestly can’t imagine a single day without you. Your kindness amazes me, and your smile is my favorite view. Thank you for being you, for your patience, and for the way you love me unconditionally.</p>
+      <p>On your special day, I hope you feel truly cherished, because you are. You deserve the world, and I promise to spend this new year of your life showing you just how much you mean to me. I hope this year brings you all the happiness and success you have been dreaming of.</p>
+      <p>May your day be filled with your favorite things, lots of laughter, and endless love. I am so lucky to be the one holding your hand through all of life's adventures.</p>
+      <p style="text-align:right; margin-top:50px; font-size:1.5rem;">Forever yours,<br><strong>Thango (Soumyadeep)</strong> <span class="heart">❤️</span></p>
+    </div>
+    <button class="btn" onclick="nextPage(3)" style="margin-top:60px;">Continue to Next Surprise</button>
+  </div>
+
+  <!-- Page 3: Questions -->
+  <div class="page" id="page3">
+    <h2 style="font-size:3rem;">A Few Questions...</h2>
+    <p style="font-size:2rem; margin:50px 0 30px;">Do you love me, Chellam?</p>
+    <button class="btn" onclick="answerYes()" style="background:#22c55e;">Yes, I love you so much ❤️</button>
+    <button class="btn" id="noBtn" onclick="moveNo()" style="background:#ef4444;">No</button>
+  </div>
+
+  <!-- Final Page -->
+  <div class="page" id="page4">
+    <h1>I Knew It! ❤️</h1>
+    <p style="font-size:2rem; max-width:850px; line-height:1.9; margin:40px 0;">
+      I know this website is not perfect...<br><br>
+      But I tried very hard to make something special for you with all my heart.<br><br>
+      When I come to Chennai, I will do many more beautiful and amazing things for you.<br>
+      You deserve the world, Chellam.
+    </p>
+    <p style="font-size:2.5rem; margin-top:60px;">I Love You Forever ❤️</p>
+  </div>
+
+  <script>
+    // Confetti Function
+    function launchConfetti() {
+      const colors = ['#ff69b4', '#ba55d3', '#ffd700', '#ff1493'];
+      for(let i = 0; i < 150; i++) {
+        setTimeout(() => {
+          const confetti = document.createElement('div');
+          confetti.textContent = ['🎉','❤️','✨','💖'][Math.floor(Math.random()*4)];
+          confetti.style.position = 'fixed';
+          confetti.style.left = Math.random() * 100 + 'vw';
+          confetti.style.top = '-20px';
+          confetti.style.fontSize = '1.8rem';
+          confetti.style.zIndex = '100';
+          confetti.style.transition = 'all 4s linear';
+          document.body.appendChild(confetti);
+          
+          setTimeout(() => {
+            confetti.style.transform = `translateY(${window.innerHeight + 100}px) rotate(${Math.random()*800}deg)`;
+            confetti.style.opacity = '0';
+          }, 50);
+          
+          setTimeout(() => confetti.remove(), 4500);
+        }, i * 8);
+      }
+    }
+
+    function nextPage(n) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById('page' + n).classList.add('active');
+      if(n === 4) launchConfetti();
+    }
+
+    function answerYes() {
+      nextPage(4);
+    }
+
+    function moveNo() {
+      const btn = document.getElementById('noBtn');
+      const maxX = window.innerWidth - 180;
+      const maxY = window.innerHeight - 120;
+      btn.style.position = 'absolute';
+      btn.style.left = Math.random() * maxX + 'px';
+      btn.style.top = Math.random() * maxY + 'px';
+    }
+
+    // Keyboard support
+    document.addEventListener('keydown', (e) => {
+      if(e.key === "Enter") {
+        const activePage = document.querySelector('.page.active');
+        if(activePage.id === 'page1') nextPage(2);
+        else if(activePage.id === 'page2') nextPage(3);
+      }
+    });
+  </script>
+</body>
+</html>
